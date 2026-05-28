@@ -1,0 +1,6 @@
+{
+  "id": "xiaoheizi",
+  "displayName": "小黑子",
+  "description": "基于 imagegen 高还原样图制作的小黑子宠物，带圆篮球、互动状态和左右转身移动。",
+  "spritesheetPath": "spritesheet.webp"
+}
